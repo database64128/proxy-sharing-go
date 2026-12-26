@@ -7,7 +7,7 @@ require (
 	github.com/go-sql-driver/mysql v1.11.0
 	github.com/gofiber/contrib/v3/zap v1.0.24
 	github.com/gofiber/fiber/v3 v3.8.0
-	github.com/jackc/pgx/v5 v5.14.0
+	github.com/jackc/pgx/v5 v5.14.1
 	github.com/mattn/go-sqlite3 v1.14.55
 	go.uber.org/zap v1.28.0
 	modernc.org/sqlite v1.64.0
